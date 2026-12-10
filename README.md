@@ -3,6 +3,10 @@
 
 **[下载安卓安装包](https://github.com/gmmlforsk-bit/ironpulse/releases/latest/download/IronPulse.apk)**　·　[下载 Mac 同步工具](https://github.com/gmmlforsk-bit/ironpulse/releases/latest/download/Iron-Pulse.zip)
 
+### v1.0.23 更新
+
+可删除误记的训练组或整场训练，历史删除后可立即撤销。新增计划面板支持左滑或点外侧空白收起。
+
 ### 怎么用
 1. 安卓用系统浏览器下载 APK，打开下载文件按系统提示安装。在「今日」新建训练计划。
 2. 按顺序添加器械，填写组数、次数和目标重量。开始训练后按实际完成情况记录，支持组间休息、跳过动作与单组修改。
